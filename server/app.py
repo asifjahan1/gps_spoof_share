@@ -5,6 +5,8 @@ import threading
 # pyrefly: ignore [missing-import]
 from pymobiledevice3.__main__ import main as py3main
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # To prevent blocking the Flask thread if pymobiledevice3 command hangs, we can run it in a separate thread.
